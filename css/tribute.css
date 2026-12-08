@@ -1,0 +1,348 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f7f5f0;
+            color: #292929;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        /* Navbar */
+
+        .navbar {
+            background-color: #f7f5f0;
+            padding: 20px 0;
+            border-bottom: 1px solid #e6e1d8;
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            font-weight: 700;
+            color: #252525;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            color: #555 !important;
+            font-size: 14px;
+            margin-left: 22px;
+        }
+
+        .nav-link:hover {
+            color: #a47c43 !important;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            padding: 85px 0;
+            background-color: #eeeae1;
+        }
+
+        .hero-text {
+            padding: 30px 20px 30px 0;
+        }
+
+        .small-heading {
+            color: #a47c43;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 65px;
+            font-weight: 600;
+            line-height: 1.15;
+            margin: 20px 0;
+        }
+
+        .hero h1 span {
+            color: #a47c43;
+        }
+
+        .hero p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 500px;
+        }
+
+        .hero-quote {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-style: italic;
+            color: #6c5637;
+            margin-top: 30px;
+        }
+
+        /* Image Containers */
+
+        .hero-image-container {
+            width: 100%;
+            height: 460px;
+            background-color: #e2ded5;
+            overflow: hidden;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+        }
+
+        .philanthropy-image-container {
+            width: 100%;
+            height: 380px;
+            background-color: #e2ded5;
+            overflow: hidden;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .philanthropy-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+        }
+
+        /* Common Section */
+
+        .section {
+            padding: 85px 0;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .section-subtitle {
+            color: #a47c43;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .section-text {
+            color: #666;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        /* About Section */
+
+        .about-section {
+            background-color: #f7f5f0;
+        }
+
+        .about-box {
+            padding: 35px;
+            background-color: #fff;
+            border-left: 3px solid #b08b55;
+        }
+
+        .about-box p {
+            color: #666;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        /* Achievements Section */
+
+        .achievement-section {
+            background-color: #262626;
+            color: #fff;
+        }
+
+        .achievement-section .section-text {
+            color: #c4c4c4;
+        }
+
+        .achievement-card {
+            background-color: #333;
+            padding: 30px;
+            height: 100%;
+            border-bottom: 3px solid #b08b55;
+            transition: 0.3s;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            background-color: #393939;
+        }
+
+        .achievement-year {
+            color: #c5a16b;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .achievement-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            margin: 15px 0;
+        }
+
+        .achievement-card p {
+            color: #c4c4c4;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        /* Philanthropy Section */
+
+        .philanthropy-section {
+            background-color: #eeeae1;
+        }
+
+        /* Awards Section */
+
+        .awards-section {
+            background-color: #f7f5f0;
+        }
+
+        .award-item {
+            padding: 20px 0;
+            border-bottom: 1px solid #ded8cd;
+        }
+
+        .award-item h5 {
+            font-family: 'Playfair Display', serif;
+            font-size: 21px;
+            margin-bottom: 7px;
+        }
+
+        .award-item p {
+            color: #777;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .award-year {
+            color: #a47c43;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        /* Final Tribute */
+
+        .tribute-section {
+            background-color: #eeeae1;
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+        .tribute-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .tribute-section p {
+            color: #666;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.9;
+        }
+
+        .gold-line {
+            width: 55px;
+            height: 3px;
+            background-color: #b08b55;
+            margin: 20px auto;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #252525;
+            color: #aaa;
+            text-align: center;
+            padding: 25px 10px;
+            font-size: 13px;
+        }
+
+        footer span {
+            color: #c5a16b;
+        }
+
+        /* Tablet Responsive */
+
+        @media (max-width: 991px) {
+
+            .hero h1 {
+                font-size: 50px;
+            }
+
+            .hero-image-container {
+                height: 400px;
+            }
+
+            .philanthropy-image-container {
+                height: 350px;
+            }
+
+            .nav-link {
+                margin-left: 0;
+            }
+        }
+
+        /* Mobile Responsive */
+
+        @media (max-width: 576px) {
+
+            .hero {
+                padding: 45px 0;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .hero-text {
+                padding: 10px 5px 30px;
+            }
+
+            .hero-image-container {
+                height: 350px;
+            }
+
+            .philanthropy-image-container {
+                height: 280px;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .tribute-section h2 {
+                font-size: 30px;
+            }
+        }
